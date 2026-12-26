@@ -335,7 +335,7 @@ function FooterExt() {
           <a href="#participar" onClick={e => { e.preventDefault(); document.getElementById('participar')?.scrollIntoView({behavior:'smooth'}); }}>Alianzas</a>
         </div>
       </div>
-      <div className="ifoot-rule">© 2026 Fundación Conecta · Asociación Civil sin fines de lucro · CUIT 30-71500000-0</div>
+      <div className="ifoot-rule">© 2026 Fundación Conecta · Asociación Civil sin fines de lucro · CUIT 30-71919401-6</div>
     </footer>
   );
 }
