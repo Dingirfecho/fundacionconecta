@@ -6,7 +6,11 @@
 <meta name="robots" content="noindex">
 <title>Donar · Fundación Conecta</title>
 <script src="src/donacion.js"></script>
-<script>location.replace(donacionVigente ? DONACION.url : 'charla.html#donar');</script>
+<script>
+  const monto = Number(new URLSearchParams(location.search).get('monto'));
+  const donacion = DONACIONES.find(d => d.monto === monto);
+  location.replace(donacion ? donacion.url : 'charla.html#donar');
+</script>
 </head>
 <body>
 <p>Te llevamos a la página de donación. Si no se abre, <a href="charla.html#donar">entrá por acá</a>.</p>
