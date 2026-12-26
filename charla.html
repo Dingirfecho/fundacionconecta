@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ventas para ingenieros · Charla de Fundación Conecta</title>
+<meta name="description" content="Charla online y gratuita de ventas y storytelling para ingenieros, programadores y gente de IA. Viernes 8 de enero de 2027, 12 h, por Google Meet.">
+<meta property="og:title" content="Ventas para ingenieros · viernes 8 de enero, 12 h">
+<meta property="og:description" content="Charla online y gratuita: cómo pasar de explicar una solución a venderla.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://conecta.fund/charla.html">
+<link rel="icon" href="assets/logo-mark-square.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/site.css">
+<link rel="stylesheet" href="styles/charla.css">
+</head>
+<body>
+
+<header class="ih">
+  <a href="index.html" class="ih-brand">
+    <span class="ih-mark">FC</span>
+    <span>Fundación <strong>Conecta</strong></span>
+  </a>
+  <a href="#inscripcion" class="ih-cta">Anotarme</a>
+</header>
+
+<main>
+  <section class="ch-hero">
+    <div class="ch-hero-inner">
+      <div class="ch-intro">
+        <h1>Tu solución funciona. Ahora aprendé a <em>venderla</em>.</h1>
+        <p class="ch-lead">Una charla para ingenieros, programadores y gente de IA que nunca trabajó en ventas.</p>
+        <dl class="ch-datos">
+          <div><dt>Cuándo</dt><dd>Viernes 8 de enero de 2027</dd></div>
+          <div><dt>Hora</dt><dd>12:00 a 13:30, Buenos Aires</dd></div>
+          <div><dt>Dónde</dt><dd>Online, por Google Meet</dd></div>
+          <div><dt>Quién</dt><dd>Federico Andino</dd></div>
+        </dl>
+      </div>
+
+      <div class="ch-card" id="inscripcion">
+        <form id="form" novalidate>
+          <h2>Reservá tu lugar</h2>
+          <p class="ch-nota">Es gratis. Te mandamos el link por mail.</p>
+
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" autocomplete="name" maxlength="80" required aria-describedby="nombre-error">
+          <p class="ch-error" id="nombre-error" hidden>Escribí tu nombre.</p>
+
+          <label for="mail">Mail</label>
+          <input id="mail" name="mail" type="email" autocomplete="email" maxlength="120" required aria-describedby="mail-error">
+          <p class="ch-error" id="mail-error" hidden>Revisá el mail: tiene que ser como nombre@dominio.com.</p>
+
+          <label for="dedica">A qué te dedicás <span>(opcional)</span></label>
+          <input id="dedica" name="dedica" autocomplete="organization-title" maxlength="120">
+
+          <label for="vender">Qué te gustaría vender <span>(opcional)</span></label>
+          <textarea id="vender" name="vender" rows="2" maxlength="400"></textarea>
+
+          <div class="ch-web" aria-hidden="true"><label for="web">No completar</label><input id="web" name="web" tabindex="-1" autocomplete="off"></div>
+
+          <button class="btn-primary" type="submit" id="enviar">Anotarme</button>
+          <p class="ch-error" id="form-error" role="alert" hidden>No pudimos anotarte. Probá de nuevo en un minuto o escribinos a <a href="mailto:fundacion@conecta.fund">fundacion@conecta.fund</a>.</p>
+          <p class="ch-legal">Usamos tus datos solo para esta charla y para avisarte de las próximas. Para borrarlos, respondé cualquiera de nuestros mails.</p>
+        </form>
+
+        <div id="listo" tabindex="-1" hidden>
+          <h2 id="listo-titulo">Ya tenés tu lugar</h2>
+          <p id="listo-texto"></p>
+          <p>Si no lo ves en unos minutos, buscalo en correo no deseado.</p>
+          <a class="ch-link" href="#donar" data-donar hidden>Quiero donar a la fundación</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ch-body">
+    <h2>Qué vas a ver</h2>
+    <ul class="ch-temas">
+      <li><strong>El foco es el negocio.</strong> Entender el problema del cliente y mostrar cómo tu solución le genera más dinero.</li>
+      <li><strong>Storytelling para vender.</strong> Cómo contar una solución técnica como una historia.</li>
+      <li><strong>Del PowerPoint a la demo.</strong> Un caso real, mostrado en vivo.</li>
+      <li><strong>Canales y estrategias.</strong> Dónde mostrar lo que hacés y a quién.</li>
+      <li><strong>Un prompt para armarlo con IA.</strong> Te lo llevás para usarlo con tu producto.</li>
+    </ul>
+  </section>
+
+  <section class="ch-donar" id="donar" data-donar hidden>
+    <div class="ch-donar-inner">
+      <div>
+        <h2>La charla es gratis. Si querés, <em>doná</em>.</h2>
+        <p>Tu aporte ayuda a que Fundación Conecta siga haciendo talleres y guías. El monto lo elegís vos.</p>
+      </div>
+      <div class="ch-vias">
+        <button class="btn-primary" type="button" id="mp">Donar con Mercado Pago</button>
+        <p class="ch-pasos" id="mp-pasos" role="status">El botón copia el alias y abre Mercado Pago. Ahí tocá Transferir, pegá el alias y fijate que diga Fundación Conecta.</p>
+        <h3>O transferí desde otro banco o billetera</h3>
+        <dl class="ch-cuenta" id="cuenta"></dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ch-pie">
+  <a href="index.html">Fundación Conecta</a>
+  <a href="mailto:fundacion@conecta.fund">fundacion@conecta.fund</a>
+</footer>
+
+<script src="src/charla.js"></script>
+</body>
+</html>

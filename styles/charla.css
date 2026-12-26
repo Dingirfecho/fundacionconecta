@@ -1,0 +1,60 @@
+/* Página de la charla: inscripción y donación */
+[hidden]{display:none!important}
+.ch-hero{background:var(--ink);color:white;padding:72px 32px 80px}
+.ch-hero-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:start}
+.ch-hero h1{font-family:var(--font-serif);font-size:clamp(2.2rem,4.6vw,3.3rem);font-weight:700;line-height:1.13;letter-spacing:-.02em;margin:0 0 22px;color:white;text-wrap:balance}
+.ch-hero h1 em{color:#FBBF7A}
+.ch-lead{font-size:1.12rem;color:rgba(255,255,255,.8);line-height:1.65;margin:0 0 36px;max-width:30em}
+.ch-datos{margin:0;display:grid;gap:12px}
+.ch-datos div{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:baseline}
+.ch-datos dt{font-family:var(--font-sans);font-size:.88rem;color:rgba(255,255,255,.65)}
+.ch-datos dd{margin:0;font-family:var(--font-sans);font-weight:700;font-size:1rem}
+
+.ch-card{background:var(--paper);color:var(--ink);border-radius:var(--r-card);padding:32px;scroll-margin-top:84px}
+.ch-card h2{font-size:1.6rem;margin:0 0 4px}
+.ch-nota{font-family:var(--font-sans);font-size:.94rem;margin:0 0 20px}
+.ch-card label{display:block;font-family:var(--font-sans);font-size:.88rem;font-weight:700;margin:16px 0 6px}
+.ch-card label span{font-weight:400;color:#5C5C85}
+.ch-card input,.ch-card textarea{width:100%;box-sizing:border-box;font:400 1rem/1.4 var(--font-sans);color:var(--ink);background:white;border:1.5px solid #8F8B80;border-radius:var(--r-btn);padding:11px 12px}
+.ch-card textarea{resize:vertical}
+.ch-card input[aria-invalid=true]{border-color:var(--danger)}
+.ch-card .btn-primary{width:100%;font-size:1rem;padding:14px 22px;margin-top:22px}
+.btn-primary[disabled]{opacity:.65;cursor:default;transform:none}
+.ch-error{font-family:var(--font-sans);font-size:.88rem;color:var(--danger);line-height:1.45;margin:6px 0 0}
+.ch-legal{font-family:var(--font-sans);font-size:.82rem;color:#5C5C85;line-height:1.5;margin:14px 0 0}
+.ch-web{position:absolute;left:-9999px}
+#listo:focus{outline:none}
+#listo p{font-family:var(--font-sans);margin:12px 0 0}
+.ch-link{display:inline-block;margin-top:20px;font-family:var(--font-sans);font-weight:800}
+:is(.ih a,.ch-card a,.ch-card input,.ch-card textarea,.btn-primary,.ch-donar button,.ch-pie a):focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+
+.ch-body{max-width:700px;margin:0 auto;padding:72px 32px}
+.ch-temas{list-style:none;margin:0;padding:0;gap:0}
+.ch-temas li{font-size:1.05rem;padding:16px 0;border-top:1px solid var(--border)}
+.ch-temas strong{display:block;color:var(--ink)}
+
+.ch-donar{background:var(--paper2);padding:64px 32px;scroll-margin-top:64px}
+.ch-donar-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.ch-donar p{margin:0}
+.ch-donar h3{margin:32px 0 12px}
+.ch-donar .btn-primary{font-size:1rem;padding:14px 24px}
+.ch-donar .ch-pasos{font-family:var(--font-sans);font-size:.94rem;line-height:1.55;margin-top:14px}
+.ch-cuenta{margin:0}
+.ch-cuenta div{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--border);font-family:var(--font-sans)}
+.ch-cuenta dt{font-size:.88rem;color:#5C5C85}
+.ch-cuenta dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+.ch-cuenta button{font:700 .88rem var(--font-sans);color:var(--accent);background:white;border:1.5px solid var(--border);border-radius:var(--r-pill);padding:8px 14px;cursor:pointer}
+.ch-cuenta button:hover{border-color:var(--accent)}
+
+.ch-pie{background:var(--ink);padding:32px;display:flex;gap:12px 32px;flex-wrap:wrap;justify-content:center;font-family:var(--font-sans);font-size:.88rem}
+.ch-pie a{color:rgba(255,255,255,.8)}
+.ch-pie a:hover{color:white}
+
+@media(max-width:860px){
+  .ch-hero{padding:44px 20px 48px}
+  .ch-hero-inner,.ch-donar-inner{grid-template-columns:1fr;gap:36px}
+  .ch-card{padding:24px 20px}
+  .ch-body{padding:52px 20px}
+  .ch-donar{padding:52px 20px}
+  .ih{padding:0 20px}
+}

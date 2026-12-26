@@ -166,3 +166,8 @@
   .ally{border-right:0;border-bottom:1px solid var(--border)}
   .ally:last-child{border-bottom:0}
 }
+
+/* Aviso de actividad, arriba del hero */
+.aviso{display:block;background:var(--accent);color:white;font-family:var(--font-sans);font-size:.92rem;line-height:1.5;text-align:center;padding:12px 20px}
+.aviso:hover{color:white}
+.aviso span{font-weight:800;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
