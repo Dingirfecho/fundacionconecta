@@ -21,7 +21,10 @@
     <span class="ih-mark">FC</span>
     <span>Fundación <strong>Conecta</strong></span>
   </a>
-  <a href="#inscripcion" class="ih-cta">Anotarme</a>
+  <div class="ch-acciones">
+    <a href="#donar" class="ch-ir">Donar</a>
+    <a href="#inscripcion" class="ih-cta">Anotarme</a>
+  </div>
 </header>
 
 <main>
@@ -68,7 +71,7 @@
           <h2 id="listo-titulo">Ya tenés tu lugar</h2>
           <p id="listo-texto"></p>
           <p>Si no lo ves en unos minutos, buscalo en correo no deseado.</p>
-          <a class="ch-link" href="#donar">Quiero donar a la fundación</a>
+          <a class="btn-primary ch-link" href="#donar">Donar a la fundación</a>
         </div>
       </div>
     </div>
@@ -89,11 +92,21 @@
     <div class="ch-donar-inner">
       <div>
         <h2>La charla es gratis. Si querés, <em>doná</em>.</h2>
-        <p>Tu aporte ayuda a que Fundación Conecta siga haciendo talleres y guías.</p>
+        <p>Tu aporte ayuda a que Fundación Conecta siga haciendo talleres y guías. El monto lo elegís vos.</p>
       </div>
       <div class="ch-vias">
-        <div class="ch-montos" id="montos"></div>
-        <p class="ch-alias">Por transferencia, el monto que quieras: alias <strong>conecta.fund</strong>, a nombre de Fundación Conecta (Banco Galicia). CBU 0070064120000010465839.</p>
+        <div class="ch-via">
+          <h3>Con el alias</h3>
+          <p class="ch-alias" id="alias">conecta.fund</p>
+          <button class="btn-primary" type="button" id="copiar">Copiar alias</button>
+          <p class="ch-pasos" id="copiar-pasos" role="status">Tocá Transferir en Mercado Pago o en tu banco y pegalo. Tiene que decir Fundación Conecta.</p>
+        </div>
+        <div class="ch-via">
+          <h3>Con el QR</h3>
+          <img src="assets/qr-donacion.png" width="260" height="260" alt="QR para donar a Fundación Conecta">
+          <p class="ch-pasos">Escanealo con Mercado Pago, MODO, Naranja X, Galicia o Cuenta DNI y poné el monto.</p>
+          <a class="ch-guardar" href="assets/qr-donacion.png" download="qr-fundacion-conecta.png">Guardar el QR</a>
+        </div>
       </div>
     </div>
   </section>
@@ -104,7 +117,6 @@
   <a href="mailto:fundacion@conecta.fund">fundacion@conecta.fund</a>
 </footer>
 
-<script src="src/donacion.js"></script>
 <script src="src/charla.js"></script>
 </body>
 </html>

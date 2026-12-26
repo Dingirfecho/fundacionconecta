@@ -23,23 +23,32 @@
 .ch-error{font-family:var(--font-sans);font-size:.88rem;color:var(--danger);line-height:1.45;margin:6px 0 0}
 .ch-legal{font-family:var(--font-sans);font-size:.82rem;color:#5C5C85;line-height:1.5;margin:14px 0 0}
 .ch-web{position:absolute;left:-9999px}
+#listo{scroll-margin-top:110px}
 #listo:focus{outline:none}
 #listo p{font-family:var(--font-sans);margin:12px 0 0}
-.ch-link{display:inline-block;margin-top:20px;font-family:var(--font-sans);font-weight:800}
-:is(.ih a,.ch-card a,.ch-card input,.ch-card textarea,.btn-primary,.ch-pie a):focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.ch-card .ch-link{display:block;box-sizing:border-box;text-align:center}
+.ch-card .ch-link:hover{color:white}
+:is(.ih a,.ch-donar a,.ch-card a,.ch-card input,.ch-card textarea,.btn-primary,.ch-pie a):focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
 
 .ch-body{max-width:700px;margin:0 auto;padding:72px 32px}
 .ch-temas{list-style:none;margin:0;padding:0;gap:0}
 .ch-temas li{font-size:1.05rem;padding:16px 0;border-top:1px solid var(--border)}
 .ch-temas strong{display:block;color:var(--ink)}
 
-.ch-donar{background:var(--paper2);padding:64px 32px;scroll-margin-top:64px}
-.ch-donar-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.ch-donar{background:var(--paper2);padding:72px 32px;scroll-margin-top:64px}
+.ch-donar-inner{max-width:1080px;margin:0 auto}
+.ch-donar-inner > div:first-child{max-width:34em;margin-bottom:40px}
 .ch-donar p{margin:0}
-.ch-donar .btn-primary{display:inline-block;font-size:1.05rem;padding:16px 28px;color:white}
-.ch-montos{display:flex;flex-wrap:wrap;gap:12px}
-.ch-montos:not(:empty){margin-bottom:20px}
-.ch-donar .ch-alias{font-family:var(--font-sans);font-size:.94rem;line-height:1.6;overflow-wrap:anywhere}
+.ch-vias{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.ch-via{border-top:2px solid var(--ink);padding-top:20px}
+.ch-donar h3{margin:0 0 16px;font-size:1.05rem}
+.ch-donar .ch-alias{font-family:var(--font-sans);font-size:clamp(2rem,4.4vw,2.8rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;color:var(--ink);margin-bottom:20px}
+.ch-donar .btn-primary{font-size:1.05rem;padding:15px 28px}
+.ch-donar .ch-pasos{font-family:var(--font-sans);font-size:.98rem;line-height:1.55;margin-top:16px;max-width:26em}
+.ch-donar img{display:block;width:260px;height:260px;border-radius:var(--r-card)}
+.ch-guardar{display:inline-block;margin-top:12px;font-family:var(--font-sans);font-weight:800}
+.ch-acciones{display:flex;align-items:center;gap:20px}
+.ch-ir{font-family:var(--font-sans);font-weight:800;font-size:.9rem}
 
 .ch-pie{background:var(--ink);padding:32px;display:flex;gap:12px 32px;flex-wrap:wrap;justify-content:center;font-family:var(--font-sans);font-size:.88rem}
 .ch-pie a{color:rgba(255,255,255,.8)}
@@ -47,7 +56,7 @@
 
 @media(max-width:860px){
   .ch-hero{padding:44px 20px 48px}
-  .ch-hero-inner,.ch-donar-inner{grid-template-columns:1fr;gap:36px}
+  .ch-hero-inner,.ch-vias{grid-template-columns:1fr;gap:36px}
   .ch-card{padding:24px 20px}
   .ch-body{padding:52px 20px}
   .ch-donar{padding:52px 20px}

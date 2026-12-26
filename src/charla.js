@@ -2,15 +2,13 @@ const INSCRIPCION = 'https://fedeandino.app.n8n.cloud/webhook/conecta-charla-ins
 
 const $ = id => document.getElementById(id);
 
-$('montos').append(...DONACIONES.map(d => {
-  const a = document.createElement('a');
-  a.className = 'btn-primary';
-  a.target = '_blank';
-  a.rel = 'noopener';
-  a.href = d.url;
-  a.textContent = `Donar $${d.monto.toLocaleString('es-AR', { useGrouping: 'always' })}`;
-  return a;
-}));
+$('copiar').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText('conecta.fund');
+    $('copiar').textContent = 'Alias copiado';
+    setTimeout(() => { $('copiar').textContent = 'Copiar alias'; }, 3000);
+  } catch { getSelection().selectAllChildren($('alias')); }
+});
 
 function marcar(id, mal) {
   $(id).setAttribute('aria-invalid', mal);
