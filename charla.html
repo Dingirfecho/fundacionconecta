@@ -68,7 +68,7 @@
           <h2 id="listo-titulo">Ya tenés tu lugar</h2>
           <p id="listo-texto"></p>
           <p>Si no lo ves en unos minutos, buscalo en correo no deseado.</p>
-          <a class="ch-link" href="#donar" data-donar hidden>Quiero donar a la fundación</a>
+          <a class="ch-link" href="#donar">Quiero donar a la fundación</a>
         </div>
       </div>
     </div>
@@ -85,7 +85,7 @@
     </ul>
   </section>
 
-  <section class="ch-donar" id="donar" data-donar hidden>
+  <section class="ch-donar" id="donar">
     <div class="ch-donar-inner">
       <div>
         <h2>La charla es gratis. Si querés, <em>doná</em>.</h2>
@@ -95,7 +95,12 @@
         <button class="btn-primary" type="button" id="mp">Donar con Mercado Pago</button>
         <p class="ch-pasos" id="mp-pasos" role="status">El botón copia el alias y abre Mercado Pago. Ahí tocá Transferir, pegá el alias y fijate que diga Fundación Conecta.</p>
         <h3>O transferí desde otro banco o billetera</h3>
-        <dl class="ch-cuenta" id="cuenta"></dl>
+        <dl class="ch-cuenta">
+          <div><dt>Titular</dt><dd>Fundación Conecta</dd></div>
+          <div><dt>Alias</dt><dd>conecta.fund</dd><button type="button" data-copiar="conecta.fund" aria-label="Copiar Alias">Copiar</button></div>
+          <div><dt>CBU</dt><dd>0070064120000010465839</dd><button type="button" data-copiar="0070064120000010465839" aria-label="Copiar CBU">Copiar</button></div>
+          <div><dt>Banco</dt><dd>Galicia</dd></div>
+        </dl>
       </div>
     </div>
   </section>

@@ -1,49 +1,22 @@
-// Datos para donar. Lo que queda vacío no se muestra en la página.
-const DONACION = {
-  titular: 'Fundación Conecta',
-  alias: 'conecta.fund',
-  cbu: '0070064120000010465839',
-  banco: 'Galicia',
-};
+const ALIAS = 'conecta.fund';
 const INSCRIPCION = 'https://fedeandino.app.n8n.cloud/webhook/conecta-charla-inscripcion';
 
 const $ = id => document.getElementById(id);
 
-function mostrarDonacion(d) {
-  const cuenta = [['Titular', d.titular], ['Alias', d.alias], ['CBU', d.cbu], ['Banco', d.banco]].filter(([, v]) => v);
-  if (d.alias || d.cbu) {
-    $('cuenta').replaceChildren(...cuenta.map(([k, v]) => {
-      const fila = document.createElement('div');
-      const dt = document.createElement('dt');
-      const dd = document.createElement('dd');
-      dt.textContent = k;
-      dd.textContent = v;
-      fila.append(dt, dd);
-      if (k === 'Alias' || k === 'CBU') {
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.textContent = 'Copiar';
-        b.setAttribute('aria-label', `Copiar ${k}`);
-        b.onclick = async () => {
-          try { await navigator.clipboard.writeText(v); b.textContent = 'Copiado'; }
-          catch { getSelection().selectAllChildren(dd); }
-          setTimeout(() => { b.textContent = 'Copiar'; }, 2000);
-        };
-        fila.append(b);
-      }
-      return fila;
-    }));
-    document.querySelectorAll('[data-donar]').forEach(el => { el.hidden = false; });
-  }
-}
-mostrarDonacion(DONACION);
+document.querySelectorAll('[data-copiar]').forEach(b => {
+  b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = 'Copiado'; }
+    catch { getSelection().selectAllChildren(b.parentElement.querySelector('dd')); }
+    setTimeout(() => { b.textContent = 'Copiar'; }, 2000);
+  });
+});
 
 // Mercado Pago no publica un link que abra la transferencia con el alias ya cargado:
 // copiamos el alias y abrimos Mercado Pago para que la persona lo pegue.
 $('mp').addEventListener('click', async () => {
   let copiado = true;
-  try { await navigator.clipboard.writeText(DONACION.alias); } catch { copiado = false; }
-  $('mp-pasos').textContent = `${copiado ? 'Copiamos el alias' : 'El alias es'} ${DONACION.alias}. En Mercado Pago tocá Transferir, ${copiado ? 'pegalo' : 'escribilo'} y fijate que diga ${DONACION.titular}.`;
+  try { await navigator.clipboard.writeText(ALIAS); } catch { copiado = false; }
+  $('mp-pasos').textContent = `${copiado ? 'Copiamos el alias' : 'El alias es'} ${ALIAS}. En Mercado Pago tocá Transferir, ${copiado ? 'pegalo' : 'escribilo'} y fijate que diga Fundación Conecta.`;
   const url = 'https://www.mercadopago.com.ar/';
   if (!window.open(url, '_blank')) location.href = url;
 });
