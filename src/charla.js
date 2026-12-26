@@ -1,14 +1,13 @@
+// Link de pago de la cuenta de Mercado Pago de la fundación. Vacío: el botón no se muestra.
+const LINK_MERCADO_PAGO = '';
 const INSCRIPCION = 'https://fedeandino.app.n8n.cloud/webhook/conecta-charla-inscripcion';
 
 const $ = id => document.getElementById(id);
 
-document.querySelectorAll('[data-copiar]').forEach(b => {
-  b.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = 'Copiado'; }
-    catch { getSelection().selectAllChildren(b.parentElement.querySelector('dd')); }
-    setTimeout(() => { b.textContent = 'Copiar'; }, 2000);
-  });
-});
+if (LINK_MERCADO_PAGO) {
+  $('mp').href = LINK_MERCADO_PAGO;
+  $('mp').hidden = false;
+}
 
 function marcar(id, mal) {
   $(id).setAttribute('aria-invalid', mal);

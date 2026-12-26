@@ -26,7 +26,7 @@
 #listo:focus{outline:none}
 #listo p{font-family:var(--font-sans);margin:12px 0 0}
 .ch-link{display:inline-block;margin-top:20px;font-family:var(--font-sans);font-weight:800}
-:is(.ih a,.ch-card a,.ch-card input,.ch-card textarea,.btn-primary,.ch-donar button,.ch-pie a):focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+:is(.ih a,.ch-card a,.ch-card input,.ch-card textarea,.btn-primary,.ch-pie a):focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
 
 .ch-body{max-width:700px;margin:0 auto;padding:72px 32px}
 .ch-temas{list-style:none;margin:0;padding:0;gap:0}
@@ -36,14 +36,8 @@
 .ch-donar{background:var(--paper2);padding:64px 32px;scroll-margin-top:64px}
 .ch-donar-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 .ch-donar p{margin:0}
-.ch-donar h3{margin:0 0 6px}
-.ch-donar .ch-pasos{font-family:var(--font-sans);font-size:.94rem;line-height:1.55;margin:0 0 16px}
-.ch-cuenta{margin:0}
-.ch-cuenta div{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--border);font-family:var(--font-sans)}
-.ch-cuenta dt{font-size:.88rem;color:#5C5C85}
-.ch-cuenta dd{margin:0;font-weight:700;overflow-wrap:anywhere}
-.ch-cuenta button{font:700 .88rem var(--font-sans);color:var(--accent);background:white;border:1.5px solid var(--border);border-radius:var(--r-pill);padding:8px 14px;cursor:pointer}
-.ch-cuenta button:hover{border-color:var(--accent)}
+.ch-donar .btn-primary{display:inline-block;font-size:1.05rem;padding:16px 28px;margin-bottom:20px;color:white}
+.ch-donar .ch-alias{font-family:var(--font-sans);font-size:.94rem;line-height:1.6;overflow-wrap:anywhere}
 
 .ch-pie{background:var(--ink);padding:32px;display:flex;gap:12px 32px;flex-wrap:wrap;justify-content:center;font-family:var(--font-sans);font-size:.88rem}
 .ch-pie a{color:rgba(255,255,255,.8)}
