@@ -36,9 +36,8 @@
 .ch-donar{background:var(--paper2);padding:64px 32px;scroll-margin-top:64px}
 .ch-donar-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 .ch-donar p{margin:0}
-.ch-donar h3{margin:32px 0 12px}
-.ch-donar .btn-primary{font-size:1rem;padding:14px 24px}
-.ch-donar .ch-pasos{font-family:var(--font-sans);font-size:.94rem;line-height:1.55;margin-top:14px}
+.ch-donar h3{margin:0 0 6px}
+.ch-donar .ch-pasos{font-family:var(--font-sans);font-size:.94rem;line-height:1.55;margin:0 0 16px}
 .ch-cuenta{margin:0}
 .ch-cuenta div{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--border);font-family:var(--font-sans)}
 .ch-cuenta dt{font-size:.88rem;color:#5C5C85}

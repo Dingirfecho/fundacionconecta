@@ -1,4 +1,3 @@
-const ALIAS = 'conecta.fund';
 const INSCRIPCION = 'https://fedeandino.app.n8n.cloud/webhook/conecta-charla-inscripcion';
 
 const $ = id => document.getElementById(id);
@@ -9,16 +8,6 @@ document.querySelectorAll('[data-copiar]').forEach(b => {
     catch { getSelection().selectAllChildren(b.parentElement.querySelector('dd')); }
     setTimeout(() => { b.textContent = 'Copiar'; }, 2000);
   });
-});
-
-// Mercado Pago no publica un link que abra la transferencia con el alias ya cargado:
-// copiamos el alias y abrimos Mercado Pago para que la persona lo pegue.
-$('mp').addEventListener('click', async () => {
-  let copiado = true;
-  try { await navigator.clipboard.writeText(ALIAS); } catch { copiado = false; }
-  $('mp-pasos').textContent = `${copiado ? 'Copiamos el alias' : 'El alias es'} ${ALIAS}. En Mercado Pago tocá Transferir, ${copiado ? 'pegalo' : 'escribilo'} y fijate que diga Fundación Conecta.`;
-  const url = 'https://www.mercadopago.com.ar/';
-  if (!window.open(url, '_blank')) location.href = url;
 });
 
 function marcar(id, mal) {
